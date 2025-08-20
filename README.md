@@ -1,0 +1,2 @@
+# sanzx-database
+database sc 
